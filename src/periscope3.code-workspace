@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../../../../../IdeaProjects/periscope3"
+		},
+		{
+			"name": "fft",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"java.compile.nullAnalysis.mode": "automatic"
+	}
+}

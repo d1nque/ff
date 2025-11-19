@@ -1,0 +1,42 @@
+menu "FFT Locator Config"
+
+config FFT_SAMPLE_RATE
+    int "Sample rate (Hz)"
+    default 24000
+    range 8000 96000
+
+config FFT_SIZE
+    int "FFT size (power of two)"
+    default 1024
+    range 256 4096
+
+config FFT_MIC_DISTANCE_M
+    float "Microphone spacing per axis (m)"
+    default 0.5
+
+config FFT_RANGE_NEAR_MAX_M
+    float "Near range max distance (m)"
+    default 20.0
+
+config FFT_RANGE_FAR_MAX_M
+    float "Far range max distance (m)"
+    default 1200.0
+
+config FFT_SPEED_OF_SOUND_BASE
+    float "Speed of sound at 20C (m/s)"
+    default 343.0
+
+config FFT_SPEED_TEMP_COEFF
+    float "Speed of sound temperature coefficient"
+    default 0.6
+
+config FFT_DETECTION_THRESHOLD
+    float "RMS detection threshold"
+    default 0.02
+
+config FFT_DEFAULT_TEMPERATURE_C
+    float "Default ambient temperature (°C)"
+    default 20.0
+
+endmenu
+
